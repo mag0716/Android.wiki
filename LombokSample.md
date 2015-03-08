@@ -19,3 +19,11 @@ http://projectlombok.org/setup/android.html
 1. Search for Lombok Plugin
 1. Click on Install plugin
 1. Restart Android Studio
+
+## 使用方法
+
+### @Data
+
+### @Value
+
+## 参考URL
