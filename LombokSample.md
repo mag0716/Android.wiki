@@ -24,6 +24,19 @@ http://projectlombok.org/setup/android.html
 
 ### @Data
 
+@ToString, @EqualsAndHashCode, @Getter / @Setter, @RequiredArgsConstructor を一気に適用できるアノテーション
+
+ただし、callSuper, includeFieldNames, exclude などのパラメータとは一緒に使用できない。
+
+@Setter は、final でない変数のみに適用される。
+
+全ての getter, setter は public となる。変更したい場合は、AccessLevel を使用する。
 ### @Value
 
+@ToString, @EqualsAndHashCode, @Getter, @RequiredArgsConstructor を一気に適用できるアノテーション
+
+全ての変数が private final になる。private final にしたくない場合は、@NonFinal, @PackagePrivate を使用する。
+
 ## 参考URL
+
+http://projectlombok.org/features/index.html
