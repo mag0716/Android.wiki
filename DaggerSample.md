@@ -1,5 +1,9 @@
 # DaggerSample
 
+## 対象ライブラリ
+
+Dagger
+
 http://square.github.io/dagger/
 
 ## ライブラリ使用方法
