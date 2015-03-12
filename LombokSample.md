@@ -37,6 +37,10 @@ http://projectlombok.org/setup/android.html
 
 全ての変数が private final になる。private final にしたくない場合は、@NonFinal, @PackagePrivate を使用する。
 
+### val
+
+Android Studio (Plugin) が対応していない。
+
 ## 参考URL
 
 http://projectlombok.org/features/index.html
