@@ -86,6 +86,37 @@ final 指定の変数がある場合は使用不可。
 
 Android Studio (Plugin) が対応していない。
 
+#### @CleanUp
+
+ローカル変数に指定すると、スコープを抜ける時に自動的に close() を呼び出す。
+
+`@CleanUp("dispose")`
+
+などで、呼び出すメソッドを変更可能。
+
+#### @Getter/@Setter
+
+指定された変数のgetter/setterを生成する。
+
+@Accessors で chain を true にすると、メソッドチェインが可能。
+@Accessors で fluent を true にすると、get/set がつかなくなる。
+
+#### @Builder
+
+指定されたクラスのオブジェクトを返却するBuilderクラスを生成する。
+
+#### @SneakyThrows
+
+指定されたメソッド内で throws の宣言なしで、Exception の throw を可能にする。
+
+#### @Synchronized
+
+指定されたメソッドをロックオブジェクト($LOCK)を使用して、ロックする。
+
+`@Synchronized("lock")`
+
+などで、使用するロックオブジェクトを指定する事が可能。
+
 ## 参考URL
 
 http://projectlombok.org/features/index.html
