@@ -22,7 +22,9 @@ http://projectlombok.org/setup/android.html
 
 ## 使用方法
 
-### @Data
+### LombokSample で確認済み
+
+#### @Data
 
 @ToString, @EqualsAndHashCode, @Getter / @Setter, @RequiredArgsConstructor を一気に適用できるアノテーション
 
@@ -31,17 +33,13 @@ http://projectlombok.org/setup/android.html
 @Setter は、final でない変数のみに適用される。
 
 全ての getter, setter は public となる。変更したい場合は、AccessLevel を使用する。
-### @Value
+#### @Value
 
 @ToString, @EqualsAndHashCode, @Getter, @RequiredArgsConstructor を一気に適用できるアノテーション
 
 全ての変数が private final になる。private final にしたくない場合は、@NonFinal, @PackagePrivate を使用する。
 
-### val
-
-Android Studio (Plugin) が対応していない。
-
-### @NonNull
+#### @NonNull
 
 変数、コンストラクタやメソッドの引数などに指定可能。
 
@@ -53,13 +51,19 @@ Android Studio (Plugin) が対応していない。
 @NonNull を適用した値に null を指定すると、NullPointerException が throw される。
 lombok.config を修正することで、IllegalArgumentExcpetion を throw させることも可能。
 
-### @ToString
+#### @ToString
 
 指定したクラスの toString() を自動的に生成する。
 
 callSuper で親クラスの toString を含めるかどうか、
 includeFiledNames で変数名を含めるかどうか、
 exclude で対象外の変数を指定する事が可能。
+
+### LombokSample で未確認
+
+#### val
+
+Android Studio (Plugin) が対応していない。
 
 ## 参考URL
 
