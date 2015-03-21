@@ -66,6 +66,20 @@ exclude で対象外の変数を指定する事が可能。
 callSuper で親クラスの変数を対象とするかどうか、
 exclude で対象外の変数を指定する事が可能。
 
+#### @NoArgsConstructor
+
+指定したクラスにデフォルトコンストラクタを生成する。
+
+final 指定の変数がある場合は使用不可。
+
+#### @RequiredArgsConstructor
+
+指定したクラスに初期化が必要な変数(final, @NonNull)が引数のコンストラクタを生成する。
+
+#### @AllArgsConstructor
+
+指定したクラスの全ての変数が引数のコンストラクタを生成する。
+
 ### LombokSample で未確認
 
 #### val
