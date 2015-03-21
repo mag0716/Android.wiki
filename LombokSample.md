@@ -41,6 +41,18 @@ http://projectlombok.org/setup/android.html
 
 Android Studio (Plugin) が対応していない。
 
+### @NonNull
+
+変数、コンストラクタやメソッドの引数などに指定可能。
+
+変数に指定した場合、@Setter, @Getter で生成されたメソッドの null チェックが実装される。
+コンストラクタやメソッドの引数に指定した場合も同様で、該当の変数に対して、null チェックが実装される。
+
+メソッド自体に指定する事も可能だが、処理が実装されている場合は、何も影響を受けない。
+
+@NonNull を適用した値に null を指定すると、NullPointerException が throw される。
+lombok.config を修正することで、IllegalArgumentExcpetion を throw させることも可能。
+
 ## 参考URL
 
 http://projectlombok.org/features/index.html
