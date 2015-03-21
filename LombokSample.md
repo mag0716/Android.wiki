@@ -59,6 +59,13 @@ callSuper で親クラスの toString を含めるかどうか、
 includeFiledNames で変数名を含めるかどうか、
 exclude で対象外の変数を指定する事が可能。
 
+#### @EqualsAndHashCode
+
+指定したクラスの equals(), hashCode を自動的に生成する。
+
+callSuper で親クラスの変数を対象とするかどうか、
+exclude で対象外の変数を指定する事が可能。
+
 ### LombokSample で未確認
 
 #### val
