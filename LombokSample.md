@@ -53,6 +53,14 @@ Android Studio (Plugin) が対応していない。
 @NonNull を適用した値に null を指定すると、NullPointerException が throw される。
 lombok.config を修正することで、IllegalArgumentExcpetion を throw させることも可能。
 
+### @ToString
+
+指定したクラスの toString() を自動的に生成する。
+
+callSuper で親クラスの toString を含めるかどうか、
+includeFiledNames で変数名を含めるかどうか、
+exclude で対象外の変数を指定する事が可能。
+
 ## 参考URL
 
 http://projectlombok.org/features/index.html
