@@ -32,7 +32,14 @@ Request を継承したクラスを実装し、getPriority で優先順位を返
 
 #### リトライ処理
 
-Request#setRetryPolicy を実行する
+Request#setRetryPolicy を呼び出す。
+
+DefaultRetryPolicy が使用可能。
+
+#### タイムアウト値の変更
+
+デフォルトでは、2500[msec] になっているので、
+DefaultRetryPolicy のコンストラクタに渡すタイムアウト値を変更する。
 
 ### 画像の取得、表示
 
@@ -74,3 +81,4 @@ Volley.newRequestQueue 内で、DiskBasedCached を渡しているので、
 ## 参考URL
 
 * http://techbooster.org/android/hacks/16474/
+* http://qiita.com/kuchinashi_r/items/e664c17ef2144b5f8148
