@@ -25,6 +25,37 @@ compile 'com.mcxiaoke.volley:library:1.0.+@aar'
  - API が失敗した場合、Response.ErrorListener が呼び出される
 3. RequestQueue に Request を add する
 
+### 画像の取得、表示
+
+1. NetworkImageView を配置する
+2. ImageLoader に RequestQueue, ImageChache を渡し、生成する
+3. NetworkImageView#setImageUrl を URL, ImageLoader を渡して、呼び出す
+
+#### 画像のキャッシュ
+
+##### メモリキャッシュ
+
+ImageCache を実装したクラスで行う。
+ImageCache 内では、ディスクキャッシュは実行してはならない。
+
+```
+/**
+ * Simple cache adapter interface. If provided to the ImageLoader, it
+ * will be used as an L1 cache before dispatch to Volley. Implementations
+ * must not block. Implementation with an LruCache is recommended.
+ */
+public interface ImageCache {
+    public Bitmap getBitmap(String url);
+    public void putBitmap(String url, Bitmap bitmap);
+}
+```
+##### ディスクキャッシュ
+
+Volley.newRequestQueue 内で、DiskBasedCached を渡しているので、
+自動的にディスクキャッシュ(最大5MB)が行われる。
+
+カスタマイズが必要な場合は、DiskBasedCache を継承したクラスを実装し、RequestQueue に渡す。
+
 ## 参考URL
 
 * http://techbooster.org/android/hacks/16474/
