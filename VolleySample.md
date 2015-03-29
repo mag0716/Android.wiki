@@ -26,6 +26,15 @@ compile 'com.mcxiaoke.volley:library:1.0.+@aar'
  - API が失敗した場合、Response.ErrorListener が呼び出される
 3. RequestQueue に Request を add する
 
+#### POST 実行
+
+* Request 生成時に、パラメータとして渡す
+* Request の getParams を override する
+
+#### Header を設定
+
+* Request の getHeaders を override する
+
 #### 優先順位の変更
 
 Request を継承したクラスを実装し、getPriority で優先順位を返却する。
