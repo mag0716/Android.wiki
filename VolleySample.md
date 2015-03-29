@@ -3,6 +3,7 @@
 ## 対象ライブラリ
 
 Volley
+
 https://github.com/mcxiaoke/android-volley
 
 ## 導入方法
@@ -24,6 +25,14 @@ compile 'com.mcxiaoke.volley:library:1.0.+@aar'
  - API が成功した場合、Response.Listener<T> が呼び出される
  - API が失敗した場合、Response.ErrorListener が呼び出される
 3. RequestQueue に Request を add する
+
+#### 優先順位の変更
+
+Request を継承したクラスを実装し、getPriority で優先順位を返却する。
+
+#### リトライ処理
+
+Request#setRetryPolicy を実行する
 
 ### 画像の取得、表示
 
@@ -55,6 +64,12 @@ Volley.newRequestQueue 内で、DiskBasedCached を渡しているので、
 自動的にディスクキャッシュ(最大5MB)が行われる。
 
 カスタマイズが必要な場合は、DiskBasedCache を継承したクラスを実装し、RequestQueue に渡す。
+
+### その他
+
+#### デバッグログ
+
+`adb shell setprop log.tag.Volley VERBOSE`
 
 ## 参考URL
 
