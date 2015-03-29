@@ -50,6 +50,15 @@ DefaultRetryPolicy が使用可能。
 デフォルトでは、2500[msec] になっているので、
 DefaultRetryPolicy のコンストラクタに渡すタイムアウト値を変更する。
 
+#### キャッシュ
+
+Volley.newRequestQueue を使用して、RequestQueue を生成すると、
+ディスクキャッシュが自動的に行われる。
+
+キャッシュの有効期限は、サーバによって設定された値を、Header(cache-hit-expired) から取得している。
+
+キャッシュが不要な場合は、NoCache を RequestQueue 生成時に指定する。
+
 ### 画像の取得、表示
 
 1. NetworkImageView を配置する
