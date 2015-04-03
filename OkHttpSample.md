@@ -44,6 +44,9 @@ http://square.github.io/okhttp/
 
 ### 優先順位の変更
 
+* 不可
+* どうしてもという場合は、[Retrofit](https://github.com/square/retrofit) を使用する。
+
 ### リトライ処理
 
 1. Interceptor を実装したクラスを作成
