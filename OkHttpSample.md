@@ -31,3 +31,19 @@ http://square.github.io/okhttp/
  - Callback#onFailure に失敗時の処理
 
 ※ Callback のメソッドはワーカースレッドで実行されるので UI 操作は不可。
+
+### Post 実行
+
+### Header を設定
+
+### 優先順位の変更
+
+### リトライ処理
+
+### タイムアウト値
+
+### キャッシュ
+
+## その他
+
+## 参考 URL
