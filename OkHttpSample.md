@@ -32,18 +32,37 @@ http://square.github.io/okhttp/
 
 ※ Callback のメソッドはワーカースレッドで実行されるので UI 操作は不可。
 
-### Post 実行
+### POST API 実行
+
+1. パラメータを生成
+2. Request#post にパラメータを渡して、Request を生成
+3. OkHttpClient に Request を渡して実行
 
 ### Header を設定
+
+* Request#header, Request#headers, Request#addHeader
 
 ### 優先順位の変更
 
 ### リトライ処理
 
+1. Interceptor を実装したクラスを作成
+2. OkHttpClient#interceptors().add で Interceptor を追加
+
+https://github.com/square/okhttp/wiki/Interceptors
+
 ### タイムアウト値
 
+* OkHttpClient#setConnectTimeout
+* OkHttpClient#setWriteTimeout
+* OkHttpClient#setReadTimeout
+
 ### キャッシュ
+
+* OkHttpClient#setCache
 
 ## その他
 
 ## 参考 URL
+
+https://github.com/square/okhttp/wiki
