@@ -54,6 +54,8 @@ http://square.github.io/okhttp/
 
 https://github.com/square/okhttp/wiki/Interceptors
 
+* Intercept#intercept 内で複数のリクエストを実行する場合は、application interceptors で行う必要がある
+
 ### タイムアウト値
 
 * OkHttpClient#setConnectTimeout
