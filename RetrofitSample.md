@@ -56,13 +56,19 @@ void createUser(@Body User user, Callback<User> cb);
 
 ### 優先順位を変更
 
+* 不可
+* [Android Priority Job Queue](https://github.com/path/android-priority-jobqueue) などで実現する
+
 ### リトライ処理
 
 [2.0 で簡単に実装できる様になるらしい](https://github.com/square/retrofit/issues/297)
 
 ### タイムアウト値
 
-https://github.com/square/retrofit/issues/641#issuecomment-60674680
+以下のいずれかの方法で設定する(https://github.com/square/retrofit/issues/641#issuecomment-60674680)
+
+* UrlConnectionClient を継承したクラスを作成し、RestAdapter.Builder#setClient で設定する
+* OkHttp を使用する
 
 ### キャッシュ
 
