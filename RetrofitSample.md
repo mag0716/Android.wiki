@@ -51,12 +51,22 @@ void createUser(@Body User user, Callback<User> cb);
 
 ### Header を設定
 
+* interface に宣言したメソッドに、@Headers を指定する
+* interface に宣言したメソッドの引数に @Header を指定する
+
 ### 優先順位を変更
 
 ### リトライ処理
 
+[2.0 で簡単に実装できる様になるらしい](https://github.com/square/retrofit/issues/297)
+
 ### タイムアウト値
 
+https://github.com/square/retrofit/issues/641#issuecomment-60674680
+
 ### キャッシュ
+
+* Retrofit には、キャッシュ機構はない
+* [実現するためには、OkHttpClient を利用する](https://github.com/square/retrofit/issues/791)
 
 ## その他
