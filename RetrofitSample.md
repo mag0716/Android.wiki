@@ -2,9 +2,7 @@
 
 ## 対象ライブラリ
 
-Retrofit
-
-http://square.github.io/retrofit/
+[Retrofit](http://square.github.io/retrofit/)
 
 ## 導入方法
 
@@ -50,3 +48,15 @@ void createUser(@Body User user, Callback<User> cb);
 
 * interface に定義するメソッドの戻り値を void にし、引数に Callback<T> を指定する
 * interface に定義するメソッドの戻り値に RxJava.Observable<T> を指定する
+
+### Header を設定
+
+### 優先順位を変更
+
+### リトライ処理
+
+### タイムアウト値
+
+### キャッシュ
+
+## その他
