@@ -2,7 +2,9 @@
 
 ## LibrarySample
 
-https://android-arsenal.com/ 
+ライブラリを使用したサンプル
+
+* https://android-arsenal.com/ 
 
 ### Network
 
@@ -13,6 +15,8 @@ https://android-arsenal.com/
 ### DI
 
 * [DaggerSample](https://github.com/mag0716/Android/wiki/DaggerSample)
+
+### UI
 
 ### Other
 
