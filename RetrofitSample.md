@@ -4,6 +4,10 @@
 
 [Retrofit](http://square.github.io/retrofit/)
 
+### サンプル作成時のバージョン
+
+* 1.9.0
+
 ## 導入方法
 
 ### Gradle
