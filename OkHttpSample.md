@@ -2,9 +2,7 @@
 
 ## 対象ライブラリ
 
-OkHttp
-
-http://square.github.io/okhttp/
+[OkHttp](http://square.github.io/okhttp/)
 
 ## 導入方法
 
@@ -48,10 +46,8 @@ http://square.github.io/okhttp/
 
 ### リトライ処理
 
-1. Interceptor を実装したクラスを作成
+1. [Interceptor](https://github.com/square/okhttp/wiki/Interceptors) を実装したクラスを作成
 2. OkHttpClient#interceptors().add で Interceptor を追加
-
-https://github.com/square/okhttp/wiki/Interceptors
 
 * Intercept#intercept 内で複数のリクエストを実行する場合は、application interceptors で行う必要がある
 
