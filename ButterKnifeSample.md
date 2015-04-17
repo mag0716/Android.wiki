@@ -42,3 +42,4 @@
 ## Tips
 
 * @InjectView, @InjectViews を指定する変数は、static, private 以外である必要がある
+* @OnClick を複数のメソッドに指定すると、指定したメソッド全てが呼び出される
