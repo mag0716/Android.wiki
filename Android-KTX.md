@@ -1,15 +1,19 @@
 # android-ktx
 
+調査バージョン:0.1
+
 ## animation
 
 * Animator
   * AnimatorListener の指定を楽にする
+    * 引数のデフォルト値が指定されているので不要なメソッドを指定しなくて良い
 
 ## content
 
 * Context
   * `withStyledAttribures`:`obtainStyledAttributes`して `TypedArray#recycle`まで呼び出す
 * SharePreference
+  * README にかいてあるやつ
   * `edit`:指定したラムダを実行後、`SharedPreferences.Editor#apply` まで呼び出す
 
 ### res  
@@ -26,7 +30,7 @@
 ## graphics
 
 * Color
-  * `compnentN`:分解宣言が可能になった
+  * `compnentN`:API 26 以上だが、分解宣言が可能になった
 * Rect, RectF
   * `componentN`:分解宣言が可能になった
 
@@ -39,6 +43,7 @@
 
 * Uri
   * `toUri`:String から Uri へ変換
+    * README に書いてあるやつ
 
 ## os
 
@@ -52,7 +57,7 @@
 ## text
 
 * SppannableStringBuilder
-  * TODO
+  * SppanedString の生成が StyleSpan を使わず直感的に実装できる
 
 ## time
 
@@ -62,6 +67,7 @@
 
 * Transition
   * TransitionListener の指定を楽にする
+    * 引数のデフォルト値が指定されているので不要なメソッドを指定しなくて良い
 
 ## util
 
@@ -70,6 +76,11 @@
   * `toAndroidPair`:Kotlin の Pair を Android の Pair に変換
 * SparseArray
   * SparseArray の利用が楽になる
+    * `size`
+    * `[]` でのアクセス
+    * `+` での結合
+    * `getOrDefault`, `getOrElse`
+    * `isEmpty`, `isNotEmpty`
 
 ## view
 
