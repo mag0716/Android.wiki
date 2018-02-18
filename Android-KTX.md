@@ -90,3 +90,14 @@
     * 0.1 には含まれていない
 * ViewGroup
   * `updateMargins`:デフォルト値が指定されているので一部のみマージンを変更することもできる
+
+## 気になった PR
+
+* https://github.com/android/android-ktx/pull/201
+  * ORMライブラリの利用が推奨されるので、SQLite, Curosr はこれ以上拡張されないかも
+* https://github.com/android/android-ktx/pull/217
+  * SharedPreference を保存するためのメソッド `commit`, `apply` を選べるようになりそう
+* https://github.com/android/android-ktx/pull/238
+  * `bundleOf` をタイプセーフにする -> Lint でチェック
+* https://github.com/android/android-ktx/pull/289
+  * `Log` の拡張
