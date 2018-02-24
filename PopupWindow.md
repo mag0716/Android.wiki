@@ -1,7 +1,7 @@
 # PopupWindow
 
 PopupWindow が表示される領域を制限できないのか？
--> PopupWindow を表示する位置は画面全体を元に計算されているので無理。PopupWindow の高さ自体を変更するしかない
+-> PopupWindow を表示する位置は画面全体を元に計算されているので無理。PopupWindow の高さ自体を変更するか、PopupWindow を継承して、計算処理を変更するしかない
 
 ## PopupWindow の表示位置判定はどこでやっているのか？
 
