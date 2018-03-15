@@ -7,6 +7,7 @@
 ## 現時点の調査状況
 
 * 打つ手なし
+* Spinner の表示位置、サイズ計算処理も ListPopupWindow が担っている
 * ソフトウェアキーボードの分だけ表示サイズが変わるので、そのあたりのサイズ計算処理を調査する
 
 ## PopupWindow
@@ -126,3 +127,33 @@ https://android.googlesource.com/platform/frameworks/base/+/refs/heads/master/co
 * `final int listContent = mDropDownList.measureHeightOfChildren(childWidthSpec, 0, DropDownListView.NO_POSITION, maxHeight - otherHeights, -1);` なので必ず -1
     * セルが途中で切れる可能性はあるが、表示可能高さの最大値が適用される
 
+## Spinner
+
+* https://android.googlesource.com/platform/frameworks/base/+/refs/heads/master/core/java/android/widget/Spinner.java
+
+### 実際の動作
+
+#### `overlapAnchor="true"`
+
+* anchor View の上下のサイズは見るが、anchor View の下側の領域がある一定サイズよりも大きければ、anchor View に重ねて、リサイズせずに表示する
+* anchor View の下側の領域がある一定サイズ(セル3つ分？)以下になったら、anchor View の上側に表示
+* anchor View の位置によっては、ListPopupWindow がリサイズされるが、リサイズされる量が ListPopupWindow と比べて小さく、どういう条件でリサイズされるのかがよく分からない
+
+#### `overlapAnchor="false"`
+
+* ListPopupWindow 単体での動作とほぼ同じ
+
+### 調査結果
+
+* サイズ、表示位置の計算などは `ListPopupWindow` に任せている
+
+#### 表示処理
+
+* `Spinner#performClick`
+
+##### `SpinnerPopup#show`
+
+* `computeContentWidth` でコンテンツの幅を計算
+* `LisPopupWindow#show` を呼び出す
+* `ListView` を取得し、ChoiceMode などを設定
+* anchor View が消えた場合の、再表示処理の設定
